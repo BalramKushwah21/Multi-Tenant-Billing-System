@@ -3,6 +3,8 @@ export default function Home() {
 
     <div>
       Home
+
+    <h1>Balram is a genius</h1>
     </div>
   );
 }
