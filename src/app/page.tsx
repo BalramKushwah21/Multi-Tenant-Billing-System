@@ -4,7 +4,7 @@ export default function Home() {
     <div>
       Home
 
-    <h1>Balram is a genius</h1>
+    <h1>Krishna</h1>
     </div>
   );
 }
